@@ -1,2 +1,2 @@
 # Привет из Назарово! 
-https://danila321122.github.io/IP/Lab1/aboutme.html
+https://danila321122.github.io/IP/Lab1/lab1%20Surykin.html
